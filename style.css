@@ -1,0 +1,161 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fdd835; /* Gold/Yellow Theme */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Main Container */
+.container {
+    background: white;
+    width: 100%;
+    max-width: 400px;
+    padding: 40px 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* Header Section */
+.profile-img-container {
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: center;
+}
+
+.profile-img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 0 20px rgba(253, 216, 53, 0.8);
+    border: 4px solid white; 
+}
+
+h1 {
+    font-size: 1.5rem;
+    color: #333; 
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    font-weight: 800;
+}
+
+.sub-text {
+    color: #008000;
+    font-size: 0.9rem;
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+
+/* Benefits Section */
+.benefits-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.benefit-item {
+    background: #fff9c4; 
+    padding: 15px;
+    border-radius: 50px;
+    font-weight: 700;
+    color: #333;
+    font-size: 0.95rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    text-transform: uppercase;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.benefit-item.green-accent {
+    background: #e8f5e9; 
+    color: #2e7d32;
+    border: 1px solid #c8e6c9;
+}
+
+/* CTA Section */
+.cta-container {
+    margin: 20px 0 10px 0;
+}
+
+/* NEW: Bouncing "Click Here" Text */
+.arrow-text {
+    font-weight: 800;
+    color: #d32f2f; /* Red color to grab attention */
+    margin-bottom: 10px;
+    font-size: 1rem;
+    animation: bounce 1.5s infinite; /* Continuous bouncing */
+}
+
+.telegram-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background: linear-gradient(to bottom, #ff9800, #f57f17);
+    color: white; 
+    text-decoration: none;
+    padding: 18px 20px;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: 900;
+    width: 100%;
+    box-shadow: 0 5px 15px rgba(245, 127, 23, 0.4);
+    transition: transform 0.2s;
+    text-transform: uppercase;
+    animation: pulse 2s infinite;
+}
+
+.telegram-btn:hover {
+    transform: scale(1.02);
+    background: linear-gradient(to bottom, #ffa726, #ff9800);
+}
+
+/* Animations */
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(255, 152, 0, 0.7); }
+    70% { box-shadow: 0 0 0 10px rgba(255, 152, 0, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(255, 152, 0, 0); }
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+    40% { transform: translateY(-5px); }
+    60% { transform: translateY(-3px); }
+}
+
+/* Responsive */
+@media (max-width: 400px) {
+    h1 { font-size: 1.3rem; }
+    .telegram-btn { font-size: 1rem; padding: 15px; }
+    .benefit-item { font-size: 0.85rem; padding: 12px; }
+}
+
+
+
+/* ADD THIS AT THE BOTTOM */
+.redirect-status {
+    margin-top: 15px;
+    font-size: 0.9rem;
+    color: #666;
+    font-weight: 600;
+    animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
